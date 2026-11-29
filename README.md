@@ -60,7 +60,7 @@ The demo cross-model compatibility rules in the seed are examples only and are l
 | `npm run typecheck` | TypeScript check |
 | `npm test` | Unit and database tests (needs a `rejenga_test` database owned by `rejenga`, or set `TEST_DATABASE_URL`; it is wiped on each run) |
 | `npm run db:generate` | Generate a migration after changing `src/server/db/schema.ts` |
-| `npm run db:migrate` / `db:seed` / `db:reset` | Apply migrations, load demo data, or wipe and reload |
+| `npm run db:migrate` / `db:seed` / `db:reset` | Apply migrations and load demo data, or wipe and reload |
 | `npm run ai:train` | Train linear probes on CLIP embeddings from `ai-data/` |
 | `npm run ai:eval -- damage` | Report accuracy, low-confidence rate and confusion matrix |
 
